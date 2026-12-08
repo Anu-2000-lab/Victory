@@ -1,0 +1,6 @@
+{
+  "name": "Victory Classes",
+  "description": "Results-focused academic and competitive coaching institute on Pusta Main Road, Delhi for Classes 6 to 12. Small batches, concept-first teaching, and weekly test series.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
